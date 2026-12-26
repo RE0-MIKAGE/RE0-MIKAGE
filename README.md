@@ -17,13 +17,13 @@
    
 $\color{A754E0}\normalsize{\texttt{✿.⠀⠀⠀🅈🄾🅄🅁 . Reo}}$
 
-$\color{A754E0}\normalsize{\texttt{⠀⠀⠀⠀𝘾𝙝𝙖𝙢𝙚𝙡𝙚𝙤𝙣𝙖𝙞𝙧𝙚⠀. 16 ⠀⠀ ㅤ♰ ㅤ˙ㅤ }}$
+$\color{A754E0}\normalsize{\texttt{⠀⠀⠀⠀𝘾𝙝𝙖𝙢𝙚𝙡𝙚𝙤𝙣𝙖𝙞𝙧𝙚⠀. 17 ⠀⠀ ㅤ♰ ㅤ˙ㅤ }}$
 
 $\color{A754E0}\normalsize{\texttt{⠀⠀𓈈 ﹒ 𖣠 . ᴄ+ʜ ƒяєєℓу + ∂σ ησт: 🄲𝕠𝕧𝕖𝕣/ 🅒opy ⠀ ㅤ♰ ㅤ˙ㅤ }}$
 
 $\color{A754E0}\normalsize{\texttt{⠀⠀⠀⠀˙ㅤㅤ90'𝓼⠀⠀01/09 ⠀♡ㅤ˒}}$
 
-$\color{A754E0}\normalsize{\texttt{⠀⠀⠀﹒⌗﹒𝓡ₑₒ 🅼𝙞𝙠𝙖𝙜𝙚 ꜱᴋɪɴ ᴄᴏᴜɴᴛᴇʀ: ⸝⸝⠀99/150 ˙|⠀ɢɪꜰᴛᴇᴅꜱ: 21. ㅤ✿⃝}}$
+$\color{A754E0}\normalsize{\texttt{⠀⠀⠀﹒⌗﹒𝓡ₑₒ 🅼𝙞𝙠𝙖𝙜𝙚 ꜱᴋɪɴ ᴄᴏᴜɴᴛᴇʀ: ⸝⸝⠀137/150 ˙|⠀ɢɪꜰᴛᴇᴅꜱ: 21. ㅤ✿⃝}}$
 <table border="0">
 <tr>
 <td align="center" valign="middle" width="60%">
@@ -40,7 +40,7 @@ $\color{A754E0}\normalsize{\texttt{⠀⠀⠀﹒⌗﹒𝓡ₑₒ 🅼𝙞𝙠𝙖
 </p>
 <br>
 <table border="1" cellpadding="8" cellspacing="0" width="80%">
-<tr><td align="center">Better luck next time.</td></tr>
+<tr><td align="center">But…I don’t know if I can let __our__ dream go.</td></tr>
 </table>
 </td>
 </tr>
