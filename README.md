@@ -40,7 +40,7 @@ $\color{A754E0}\normalsize{\texttt{⠀⠀⠀﹒⌗﹒𝓡ₑₒ 🅼𝙞𝙠𝙖
 </p>
 <br>
 <table border="1" cellpadding="8" cellspacing="0" width="80%">
-<tr><td align="center">But…I don’t know if I can let __our__ dream go.</td></tr>
+<tr><td align="center">But…I don’t know if I can let our dream go.</td></tr>
 </table>
 </td>
 </tr>
